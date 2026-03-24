@@ -1,0 +1,39 @@
+{
+  "name": "@soundchain/openclaw-plugin",
+  "version": "1.0.0",
+  "description": "SoundChain plugin for OpenClaw — music search, OGUN streaming rewards, War Room diagnostics, Phil Jackson Triangle pipeline, and Pulse messaging channel.",
+  "type": "module",
+  "main": "index.ts",
+  "files": [
+    "index.ts",
+    "runtime-api.ts",
+    "openclaw.plugin.json",
+    "src/"
+  ],
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "soundchain",
+    "music",
+    "ogun",
+    "web3",
+    "streaming",
+    "ai-agent"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/soundchainio/openclaw-soundchain-plugin.git"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@sinclair/typebox": "0.34.48"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.3.0"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
